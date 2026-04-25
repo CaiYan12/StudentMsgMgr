@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build (Release)",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c", "build.bat"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Build (Debug)",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c", "build_debug.bat"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Clean",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-Command",
+        "Remove-Item -Recurse -Force release,debug -Error Action SilentlyContinue; Remove-Item Makefile,Makefile.Debug,Makefile.Release,.qmake.stash,ui_*.h,moc_*,object_script* -Force -ErrorAction SilentlyContinue"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug StudentMsgMgr",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\release\\StudentMsgMgr.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}\\release",
+      "environment": [
+        { "name": "PATH", "value": "C:\\Qt\\6.10.0\\msvc2022_64\\bin;${env:PATH}" }
+      ],
+      "console": "integratedTerminal",
+      "preLaunchTask": "Build (Debug)"
+    },
+    {
+      "name": "Run StudentMsgMgr (Release)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\release\\StudentMsgMgr.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}\\release",
+      "environment": [
+        { "name": "PATH", "value": "C:\\Qt\\6.10.0\\msvc2022_64\\bin;${env:PATH}" }
+      ],
+      "console": "integratedTerminal",
+      "preLaunchTask": "Build (Release)"
+    }
+  ]
+}

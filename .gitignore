@@ -1,0 +1,32 @@
+# 构建产物
+release/
+debug/
+.obj/
+
+# qmake 生成
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+ui_*.h
+moc_*.cpp
+moc_*.obj
+object_script.*
+
+# Qt Creator
+*.pro.user
+.qtc_clangd/
+
+# Visual Studio
+.vs/
+*.suo
+*.sln
+*.vcxproj*
+
+# 发布包
+*.zip
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
